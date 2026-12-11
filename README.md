@@ -1,13 +1,13 @@
 # SOFTWARE DOCUMENTATION
 | FIELD          | VALUE                |
 |:----------------:|:------------------:|
-|SOFTWARE NAME  |                       |
-|VERSION        |                       |
-|ENGINEER(S)    |                       |
-|DATE INITIATED |    DD MON YYYY                   |
+|SOFTWARE NAME  |        christmas_script_generator               |
+|VERSION        |       Alpha                |
+|ENGINEER(S)    |                Zachary Roberts       |
+|DATE INITIATED |    11 DEC 2026                |
 |DATE ACCEPTED  | DD MON YYYY           |
-|LANGUAGE(S)    |                       |
-|TARGET ENVIRONMENT|                    |
+|LANGUAGE(S)    |       C++                |
+|TARGET ENVIRONMENT|     Windows Desktop               |
 |DEVELOPMENT STATUS| (REQUIREMENTS) DESIGN IMPLEMENTATION TESTING MAINTENANCE|
 
 
@@ -16,7 +16,7 @@
 
 ### 1A FUNCTION DESCRIPTION MANUAL
 
-- EXPLAIN WHAT SYSTEM DOES
+hallmark_script_generator is under design to generate Christmas movie scripts.
 
 ### 1B INSTALLATION MANUAL
 
