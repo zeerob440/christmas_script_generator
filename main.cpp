@@ -1,17 +1,17 @@
 /*
-SOFTWARE NAME HERE
+christmas_script_generator
 
-VERSION:
-ENGINEERS(S):
-DATE INITIATED:
+VERSION: Alpha
+ENGINEERS(S): Zachary Roberts
+DATE INITIATED: 11 DEC 2026
 DATE ACCEPTED:
-LANGUAGES(S):
-TARGET ENVIRONMENT:
+LANGUAGES(S): C++
+TARGET ENVIRONMENT: Windows Desktop
 DEVELOPMENT STATUS: (REQUIREMENTS) | DESIGN | IMPLEMENTATION | TESTING | MAINTENANCE
 
 
 Proudly Engineered by Zachary Roberts 11 DEC 2026
-"So algorithmic they write themselves.""
+"So algorithmic they write themselves."
 
 -------------------------------------------------------------------------------------------------------
 1A FUNCTION DESCRIPTION MANUAL

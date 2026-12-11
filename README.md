@@ -16,7 +16,7 @@
 
 ### 1A FUNCTION DESCRIPTION MANUAL
 
-hallmark_script_generator is under design to generate Christmas movie scripts.
+christmas_script_generator is under design to generate generic Christmas movie scripts.
 
 ### 1B INSTALLATION MANUAL
 
