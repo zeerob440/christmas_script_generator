@@ -1,7 +1,7 @@
 #include <iostream>
 #include <string>
-#include <random>
 #include "../include/validator.hpp"
+#include "../include/script_generator.hpp"
 using namespace std; 
 
 /*
@@ -105,8 +105,8 @@ int main(){
         char selection_char = menu_char();
 
         if(selection_char == 'g'){
-            // FIXME cout check
-            cout << "generate script function here.";
+            //TODO TEST on compile demo2.exe
+            gen_script();
         }
         else if(selection_char == 'q'){
             break;
