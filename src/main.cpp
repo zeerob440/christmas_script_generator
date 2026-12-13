@@ -1,3 +1,9 @@
+#include <iostream>
+#include <string>
+#include <random>
+#include "../include/validator.hpp"
+using namespace std; 
+
 /*
 christmas_script_generator
 
@@ -7,7 +13,7 @@ DATE INITIATED: 11 DEC 2026
 DATE ACCEPTED:
 LANGUAGES(S): C++
 TARGET ENVIRONMENT: Windows Desktop
-DEVELOPMENT STATUS: (REQUIREMENTS) | DESIGN | IMPLEMENTATION | TESTING | MAINTENANCE
+DEVELOPMENT STATUS: REQUIREMENTS| (DESIGN) | IMPLEMENTATION | TESTING | MAINTENANCE
 
 
 Proudly Engineered by Zachary Roberts 11 DEC 2026
@@ -78,3 +84,40 @@ TEST SPECIFICATION:
 FUNCTIONS AS DESIGNED DATE:
 --------------------------------------------------------------------------------------------------------------------------------------
 */
+
+//Start main.cpp
+
+void main(){
+    // main navigation menu
+    // declarations
+    string welcome = R"(
+    Welcome to Christmas Script Generator!
+    
+    Enter "g" to generate a christmas movie script or enter 'q'  to exit.
+
+    >>>
+    )";
+
+    while (true) {
+
+        cout << welcome;
+        //use processed 
+        char selection_char = menu_char();
+
+        if(selection_char == 'g'){
+            // FIXME cout check
+            cout << "generate script function here.";
+        }
+        else if(selection_char == 'q'){
+            break;
+        }
+        else {
+            cout << "AN UNEXPECTED ERROR OCCURRED." << "\n";
+            continue;
+        }
+    }
+    cout << "Goodbye, Happy Holidays!" << "\n";
+}
+
+
+
