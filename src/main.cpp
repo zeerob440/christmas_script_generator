@@ -87,7 +87,7 @@ FUNCTIONS AS DESIGNED DATE:
 
 //Start main.cpp
 
-void main(){
+int main(){
     // main navigation menu
     // declarations
     string welcome = R"(
@@ -117,6 +117,8 @@ void main(){
         }
     }
     cout << "Goodbye, Happy Holidays!" << "\n";
+
+    return 0;
 }
 
 
