@@ -28,7 +28,7 @@ string gen_script() {
 
     // build woman
 
-    string fe_name = fe_statuses[generate_range16()];
+    string fe_name = fe_names[generate_range16()];
 
     // male attributes
 
