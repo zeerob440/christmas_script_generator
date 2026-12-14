@@ -6,9 +6,9 @@ using namespace std;
 int generate_range2() {
     /*
     determines if:
-    string fe_status[2] = {"city Woman", "small town girl"}
+    string fe_statuses[2] = {"city Woman", "small town girl"}
     AND
-    string m_status[2]{"city man", "small town guy"};
+    string m_statuses[2]{"city man", "small town guy"};
 
     are from a city or a small town
 

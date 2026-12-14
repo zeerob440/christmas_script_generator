@@ -1,18 +1,18 @@
 #include <iostream>
 #include <string>
-#include <random>
+#include "../include/random_gen.hpp"
 using namespace std;
 
 //TODO: void or string not need to flowchart this first.
 string gen_script() {
 
     // lead woman attributes.
-    string fe_status[2] = {"city woman", "small town girl"};
+    string fe_statuses[2] = {"city woman", "small town girl"};
 
     // flagged if female lead is a professional
     bool f_is_professional = false;
 
-    string fe_name[16] = {"Melanie", "Brooke", "Marlee", "Holly", "Merry", "Lucy", "Angie", "Karen" , "Lacey", "Lara", "Nicky", 
+    string fe_names[16] = {"Melanie", "Brooke", "Marlee", "Holly", "Merry", "Lucy", "Angie", "Karen" , "Lacey", "Lara", "Nicky", 
         "Willow", "Brie", "Emily", "Noel", "Mackenzie"};
 
     // female smalltown jobs
@@ -25,16 +25,18 @@ string gen_script() {
         "cheif", "legal secretary", "business intern", "Assistant Art Planner", "florist", "architectural intern", "interior design assistant",
         "fashion photographer", "baker"};
 
+
+    // build woman
+
+    string fe_name = fe_statuses[generate_range16()];
+
     // male attributes
 
-    string m_status[2] = {"city man", "small town guy"};
-    
-    /*cout << "inside gen_script. enter return string" << "\n";
-    // remove after testing 
-    string dog;
-    cin >> dog;
-    */
+    string m_statuses[2] = {"city man", "small town guy"};
+
+
+   // use fe_name as a place holder return value to main.cpp
    // TODO, make sure to build out return var in main.cpp
-    return script;
+    return fe_name;
     
 }

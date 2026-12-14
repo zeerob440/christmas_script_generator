@@ -104,8 +104,11 @@ int main(){
         char selection_char = menu_char();
 
         if(selection_char == 'g'){
-            //TODO TEST on compile demo2.exe
-            gen_script();
+            //TODO TEST on compile demo3.exe
+            // woman name should return
+            // FIXME: cout check
+            string test_name = gen_script();
+            cout << test_name << "\n";
             
         }
         else if(selection_char == 'q'){
