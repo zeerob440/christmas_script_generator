@@ -9,6 +9,6 @@ string gen_script(){
     // remove after testing 
     string dog;
     cin >> dog;
-    return;
+    return dog;
     
 }

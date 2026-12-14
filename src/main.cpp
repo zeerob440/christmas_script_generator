@@ -95,8 +95,7 @@ int main(){
     
     Enter "g" to generate a christmas movie script or enter 'q'  to exit.
 
-    >>>
-    )";
+    >>> )";
 
     while (true) {
 
