@@ -106,6 +106,7 @@ int main(){
         if(selection_char == 'g'){
             //TODO TEST on compile demo2.exe
             gen_script();
+            
         }
         else if(selection_char == 'q'){
             break;
