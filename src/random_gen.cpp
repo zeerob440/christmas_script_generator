@@ -19,7 +19,7 @@ int generate_range2() {
    // generate random numbers
    mt19937 generate(rd2());
    // set range 1-2 inclusive
-   uniform_int_distribution<int> range_2(1, 2);
+   uniform_int_distribution<int> range_2(0, 1);
 
    int background_range = range_2(generate);
     // returns to script_generator.gen_script()
@@ -31,7 +31,7 @@ int generate_range16() {
 
     random_device rd16;
     mt19937 gen16(rd16());
-    uniform_int_distribution<int> range_16(1, 16);
+    uniform_int_distribution<int> range_16(0, 15);
     int choice16 = range_16(gen16);
 
     return choice16;
