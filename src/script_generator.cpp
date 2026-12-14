@@ -35,8 +35,13 @@ string gen_script() {
     string m_statuses[2] = {"city man", "small town guy"};
 
 
-   // use fe_name as a place holder return value to main.cpp
-   // TODO, make sure to build out return var in main.cpp
+   // use fe_name as a placeholder return value to main.cpp
+   /*
+    TODO, test random value returns for the female character.
+    next build out fe_statuses
+    if city -> city jobs else country country jobs
+    set up is_professional bool depending on selected job. 
+    */ 
     return fe_name;
     
 }

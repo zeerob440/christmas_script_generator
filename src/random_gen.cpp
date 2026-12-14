@@ -26,9 +26,8 @@ int generate_range2() {
    return background_range;
 
 } 
-
+// generates a random int between 0 - 15. used for selections with arrays that have 16 elements.
 int generate_range16() {
-
     random_device rd16;
     mt19937 gen16(rd16());
     uniform_int_distribution<int> range_16(0, 15);
