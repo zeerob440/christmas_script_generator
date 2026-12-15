@@ -58,11 +58,6 @@ string gen_script() {
             || fe_career == "doctor"){
                 f_is_professional = true;
 
-             // test structure for demo6.exe
-            string test_return = format("Name is: {}. She is a {} from: {}, who works as a {}", fe_name, fe_status, fe_hometown, fe_career);
-            
-                return test_return;
-     
             }   
     }
     // woman is from small town
@@ -81,12 +76,11 @@ string gen_script() {
             || fe_career == "chef"){
                 f_is_professional = true;
 
-
-             // test structure for demo6.exe
-            string test_return = format("Name is: {}. She is a {} from: {}, who works as a {}", fe_name, fe_status, fe_hometown, fe_career);
-            
-                return test_return;    
             }
+
+    string test_return = format("Name is: {}. She is a {} from: {}, who works as a {}", fe_name, fe_status, fe_hometown, fe_career);
+            
+        return test_return;  
     }
 
     // male attributes
