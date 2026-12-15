@@ -7,9 +7,22 @@ using namespace std;
 //TODO: void or string not need to flowchart this first.
 string gen_script() {
 
+    // declarations
+
+    // attributes shared my male and female characters
+    // used by small town men and women 
+    string towns[7] = {"Hope Valley", "Santaville", "Homestead", "Evergreen", "Silver Falls", "Juniper", "New Carlisle"};
+    
+    // used by big city men and women
+    string cities[7] = {"New York City", "Chicago", "LA", "Denver", "Boston", "Seattle", "Toronto"};
+
+     // for both men and women
+    string city_careers[16] = {"lawyer", "CEO", "advertising executive", "architect", "interior designer", "fashion magazine editor",
+        "chef", "doctor", "legal secretary", "business intern", "Assistant Art Planner", "florist", "architectural intern", "interior design assistant",
+        "fashion photographer", "baker"};
+
     // lead woman attributes.
    
-
     // flagged if female lead is a professional
     bool f_is_professional = false;
 
@@ -23,17 +36,6 @@ string gen_script() {
     string fe_statuses[2] = {"big city woman", "small town girl"};
     // selects female background status from statuses
     string fe_status = fe_statuses[generate_range2()];
-
-    // for both men and women
-    string city_careers[16] = {"lawyer", "CEO", "advertising executive", "architect", "interior designer", "fashion magazine editor",
-        "chef", "doctor", "legal secretary", "business intern", "Assistant Art Planner", "florist", "architectural intern", "interior design assistant",
-        "fashion photographer", "baker"};
-
-    // used by small town men and women 
-    string towns[7] = {"Hope Valley", "Santaville", "Homestead", "Evergreen", "Silver Falls", "Juniper", "New Carlisle"};
-    
-    // used by big city men and women
-    string cities[7] = {"New York City", "Chicago", "LA", "Denver", "Boston", "Seattle", "Toronto"};
 
      // female small town jobs
     string fe_twn_careers[16] = {"lawyer", "Christmas store owner", "boutique owner", "wedding planner", "horse rancher", "interior designer",
@@ -87,10 +89,10 @@ string gen_script() {
     //string m_statuses[2] = {"big city man", "small town guy"};
 
     /*
-    TODO, test random value returns for the female characte  
- */ 
+    TODO, test random value returns for the female characters  
+    */ 
     string test_return = format("Name is: {}. She is a {} from: {}, who works as a {}", fe_name, fe_status, fe_hometown, fe_career);
-            
+    // when testing is finished, remember to rename return as script     
     return test_return;  
      
 }
