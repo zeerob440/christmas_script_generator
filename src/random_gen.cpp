@@ -16,11 +16,10 @@ int generate_range2() {
     */
    // seed generator
    random_device rd2;
-   // generate random numbers
+   // generate random numbers using random  device
    mt19937 generate(rd2());
-   // set range 1-2 inclusive
+   // set range 0-1 inclusive
    uniform_int_distribution<int> range_2(0, 1);
-
    int background_range = range_2(generate);
     // returns to script_generator.gen_script()
    return background_range;
@@ -36,3 +35,12 @@ int generate_range16() {
     return choice16;
 
 }
+
+// generates random number between 0 and 6
+ int generate_range7(){
+    random_device rd7;
+    mt19937 gen7(rd7());
+    uniform_int_distribution<int> range_7(0, 6);
+    int choice7 = range_7(gen7);
+    return choice7;
+ }
