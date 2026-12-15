@@ -77,7 +77,8 @@ string gen_script() {
             || fe_career == "wedding planner"
             || fe_career == "horse rancher"
             || fe_career == "interior designer"
-            || fe_career == "newspaper editor"){
+            || fe_career == "newspaper editor"
+            || fe_career == "chef"){
                 f_is_professional = true;
 
 
@@ -90,7 +91,7 @@ string gen_script() {
 
     // male attributes
 
-    string m_statuses[2] = {"big city man", "small town guy"};
+    //string m_statuses[2] = {"big city man", "small town guy"};
 
     /*
     TODO, test random value returns for the female character.
