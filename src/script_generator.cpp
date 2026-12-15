@@ -32,7 +32,6 @@ string gen_script() {
     // used by small town men and women 
     string towns[7] = {"Hope Valley", "Santaville", "Homestead", "Evergreen", "Silver Falls", "Juniper", "New Carlisle"};
     
-
     // used by big city men and women
     string cities[7] = {"New York City", "Chicago", "LA", "Denver", "Boston", "Seattle", "Toronto"};
 
@@ -41,12 +40,16 @@ string gen_script() {
         "newspaper editor", "chef", "legal secretary", "cashier", "florist", "assistant wedding planner", "horse groomer", "interior design assistant",
         "newspaper writer", "baker"};
 
+    // default declarations evaluated in scope of if/else structure. 
+    string fe_career;
+    string fe_hometown;
+
     // selection to determine female career path
     if (fe_status == "big city woman") {
         // generates female career for city_careers
-        string fe_career = city_careers[generate_range16()];
+        fe_career = city_careers[generate_range16()];
         // generate city she if from store in fe_city
-        string fe_hometown = cities[generate_range7()];
+        fe_hometown = cities[generate_range7()];
         // determine if woman is a professional, otherwise f_is_professional remains false.
         if (fe_career == "lawyer"
             || fe_career == "CEO"
@@ -62,9 +65,9 @@ string gen_script() {
     }
     // woman is from small town
     else {
-        string fe_career = fe_twn_careers[generate_range16()];
+         fe_career = fe_twn_careers[generate_range16()];
         // determine which town she is from.
-        string fe_hometown = towns[generate_range7()];
+         fe_hometown = towns[generate_range7()];
         // determine if small town woman is professional
         if (fe_career == "lawyer"
             || fe_career == "Christmas store owner"
@@ -77,10 +80,6 @@ string gen_script() {
                 f_is_professional = true;
 
             }
-
-    string test_return = format("Name is: {}. She is a {} from: {}, who works as a {}", fe_name, fe_status, fe_hometown, fe_career);
-            
-        return test_return;  
     }
 
     // male attributes
@@ -88,8 +87,10 @@ string gen_script() {
     //string m_statuses[2] = {"big city man", "small town guy"};
 
     /*
-    TODO, test random value returns for the female character.
-
-    */ 
+    TODO, test random value returns for the female characte  
+ */ 
+    string test_return = format("Name is: {}. She is a {} from: {}, who works as a {}", fe_name, fe_status, fe_hometown, fe_career);
+            
+    return test_return;  
      
 }
