@@ -142,7 +142,9 @@ string gen_script() {
     }
 
     /*
-    TODO, test random value returns for the female characters  
+    TODO, test random value returns for the female characters 
+    
+    // TODO create plot development in generate_script.cpp using char "attributes", flowchart design.
     */ 
     string test_return = format("{} is a {} from {} who works as a {}. {}, is a {} from {} and works as a {}."     
     , fe_name, fe_status, fe_hometown, fe_career, m_name, m_status, m_hometown, m_career);
