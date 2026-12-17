@@ -23,9 +23,6 @@ string gen_script() {
 
     // lead woman attributes.
    
-    // flagged if female lead is a professional
-    bool f_is_professional = false;
-
     string fe_names[16] = {"Melanie", "Brooke", "Marlee", "Holly", "Merry", "Lucy", "Angie", "Karen" , "Lacey", "Lara", "Nicky", 
         "Willow", "Brie", "Emily", "Noel", "Mackenzie"};
 
@@ -42,7 +39,9 @@ string gen_script() {
         "newspaper editor", "chef", "legal secretary", "cashier", "florist", "assistant wedding planner", "horse groomer", "interior design assistant",
         "newspaper writer", "baker"};
 
-    // default declarations evaluated in scope of if/else structure. 
+    // default declarations evaluated in scope of if/else structure.
+    // flagged if female lead is a professional
+    bool f_is_professional = false; 
     string fe_career;
     string fe_hometown;
 
@@ -85,13 +84,69 @@ string gen_script() {
     }
 
     // male attributes
+    // male names
+    string m_names[16] = {"Aiden", "Brandon", "Jack", "Clay", "Zac", "Matthew", "Kevin", "Brody",
+        "Finn", "Jackson", "James", "Kai", "Jason", "Ken", "Noah", "Oliver"};
+    // select male name
+    string m_name = m_names[generate_range16()];
+    // male background status
+    string m_statuses[2] = {"big city man", "small town guy"};
+    // determine m_status
+    string m_status = m_statuses[generate_range2()];
+    
+    // used if man is from small town
+    string m_twn_careers[16] = {"lawyer", "Christmas store owner", "coffee shop owner", "wedding planner", "horse rancher", "interior designer",
+        "newspaper editor", "chef", 
+        "legal secretary", "cashier", "barista", "assistant wedding planner", "ranch hand", "interior design assistant", "newspaper photographer",
+        "baker"};
+    
+    // declare m_hometown and m_career vars to be use in subsequent if/else structure
+    string m_career;
+    string m_hometown;
+    // to determine some plot points
+    bool m_is_professional = false;
+    
 
-    //string m_statuses[2] = {"big city man", "small town guy"};
+    if (m_status == "big city man"){
+        //determine city
+        m_hometown = cities[generate_range7()];
+        // determine career
+        m_career = city_careers[generate_range16()];  
+
+        if (m_career == "lawyer"
+            || m_career == "CEO"
+            || m_career == "advertising executive"
+            || m_career == "architect"
+            || m_career == "interior designer"
+            || m_career == "fashion magazine editor"
+            || m_career == "chef"
+            || m_career == "doctor"){
+                m_is_professional = true;
+            } 
+
+    }
+    // if man is "small town guy"
+    else {m_career = m_twn_careers[generate_range16()];
+
+        if (m_career == "lawyer"
+        || m_career == "Christmas store owner"
+        || m_career == "coffee shop owner"
+        || m_career == "wedding planner"
+        || m_career == "horse rancher"
+        || m_career == "interior designer"
+        || m_career == "newspaper editor"
+        || m_career == "chef"){
+            m_is_professional = true;
+        }
+
+    }
 
     /*
     TODO, test random value returns for the female characters  
     */ 
-    string test_return = format("Name is: {}. She is a {} from: {}, who works as a {}", fe_name, fe_status, fe_hometown, fe_career);
+    string test_return = format("Our female lead is {} is a {} from {}, who works as a {}. Our male heartthrob is {}, is a {} from {},and works as a {}."
+        
+    , fe_name, fe_status, fe_hometown, fe_career, m_name, m_status, m_hometown, m_career);
     // when testing is finished, remember to rename return as script     
     return test_return;  
      
