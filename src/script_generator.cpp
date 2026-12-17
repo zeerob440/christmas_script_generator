@@ -127,7 +127,7 @@ string gen_script() {
     }
     // if man is "small town guy"
     else {m_career = m_twn_careers[generate_range16()];
-        m_career = towns[generate_range7()];
+        m_hometown = towns[generate_range7()];
         if (m_career == "lawyer"
         || m_career == "Christmas store owner"
         || m_career == "coffee shop owner"
