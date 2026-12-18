@@ -22,7 +22,8 @@ Proudly Engineered by Zachary Roberts 11 DEC 2026
 -------------------------------------------------------------------------------------------------------
 1A FUNCTION DESCRIPTION MANUAL
 
-describe what the software does here
+christmas_script_generator generates scripts common predictble TV Christmas movies. It 
+uses the formulaic and predictable plots of thes movies to build script for these movies.
 
 1B INSTALLATION MANUAL
 

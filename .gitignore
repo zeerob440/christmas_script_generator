@@ -1,3 +1,4 @@
 # c++ artifacts
 *.o
 *.obj
+*.exe
