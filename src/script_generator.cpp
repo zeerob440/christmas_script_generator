@@ -106,7 +106,6 @@ string gen_script() {
     // to determine some plot points
     bool m_is_professional = false;
     
-
     if (m_status == "big city man"){
         //determine city
         m_hometown = cities[generate_range7()];
@@ -140,6 +139,27 @@ string gen_script() {
         }
 
     }
+
+
+    // plot potential conditions and scripts
+
+/*
+string rivals(); // if professional == true same job, same city or town
+string setback(); // big city woman and professional && small_town man
+string mixup(); // same job different city or town
+string take_over(); big city man prof man small town woman // more conditions as well
+string boss(); // prof man, entry woman same city or town
+string family_crisis(); prof woman city, small town man
+string  alt_life(); 
+
+string default()
+*/
+
+/* 
+
+    // build plot if/else if /else structure
+
+
 
     /*
     TODO, test random value returns for the female characters 
