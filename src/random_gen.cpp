@@ -21,7 +21,7 @@ int generate_range2() {
    // set range 0-1 inclusive
    uniform_int_distribution<int> range_2(0, 1);
    int background_range = range_2(generate);
-    // returns to script_generator.gen_script()
+   // returns to script_generator.gen_script()
    return background_range;
 
 } 

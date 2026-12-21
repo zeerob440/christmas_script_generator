@@ -3,9 +3,7 @@
 #include <string>
 using  namespace std; 
 
-
 /*
-
 potential plots
 string rivals(); // if professional == true same job, same city or town
 string setback(); // big city woman and professional && small_town man

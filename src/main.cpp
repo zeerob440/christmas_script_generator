@@ -16,7 +16,6 @@ LANGUAGES(S): C++ 23
 TARGET ENVIRONMENT: Windows Desktop
 DEVELOPMENT STATUS: REQUIREMENTS| (DESIGN) | IMPLEMENTATION | TESTING | MAINTENANCE
 
-
 Proudly Engineered by Zachary Roberts 11 DEC 2026
 "So algorithmic they write themselves."
 
