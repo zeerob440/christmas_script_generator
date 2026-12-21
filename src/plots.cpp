@@ -17,13 +17,8 @@ string  alt_life();
 string default()
 */
 
-// passing an array as an arg
 /*
-ORDERED SUCH THAT:
-string char_attributes[8] = {fe_name, m_name, fe_status, m_status, fe_hometown, m_hometown,
-        fe_career, m_career};
-male attributes are odd indices
-female attributes are even indices
+passed map reference char_attributes as arg for default_plot() to increase readability
 */
 string default_plot(map <string, string>& char_attributes){
 

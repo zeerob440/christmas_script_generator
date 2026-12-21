@@ -143,11 +143,8 @@ string gen_script() {
     }
 
      /*
-    char_attributes is an array that contains all the generated char attributes
-    this array is passed to plots.cpp develop scripts
-
-    female attributes are even indicies
-    male attributes are odd indicies
+    char_attributes is map that stroes all the generated char attributes
+    this map  is passed to plots.cpp via reference to develop scripts
     */
     map <string, string> char_attributes = {
         {"fe_name", fe_name}, 
