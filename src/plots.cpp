@@ -31,5 +31,6 @@ string default_plot(string char_attributes[]){
     string dplot = format(("{0} is a {6} from {4} who works as a {}. {}, is a {} from {} and works as a {}."     
     , char_attributes[0], char_attributes[2], char_attributes[4], char_attributes[6],
      char_attributes[1], char_attributes[3], char_attributes[5], char_attributes[7]));
-    return dplot;
+    
+     return dplot;
 }
