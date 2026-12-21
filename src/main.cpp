@@ -110,8 +110,8 @@ int main(){
             //TODO TEST on compile demo3.exe
             // woman name should return
             // FIXME: cout check
-            string test_name = gen_script();
-            cout << test_name << "\n";
+            string test_plot = gen_script();
+            cout << gen_script << "\n";
             
         }
         else if(selection_char == 'q'){
