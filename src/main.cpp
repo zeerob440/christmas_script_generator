@@ -112,7 +112,7 @@ int main(){
             // woman name should return
             // FIXME: cout check
             string test_plot = gen_script();
-            cout << gen_script << "\n";
+            cout << test_plot << "\n";
             
         }
         else if(selection_char == 'q'){

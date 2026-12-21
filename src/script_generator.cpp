@@ -144,7 +144,7 @@ string gen_script() {
      /*
     char_attributes is an array that contains all the generated char attributes
     this array is passed to plots.cpp develop scripts
-    
+
     female attributes are even indicies
     male attributes are odd indicies
     */
@@ -164,7 +164,7 @@ return test_return_de_plots;
     // TODO create plot development in generate_script.cpp using char "attributes", flowchart design.
 
     // test 01
-    string test_return = format("{} is a {} from {} who works as a {}. {}, is a {} from {} and works as a {}."     
+    //string test_return = format("{} is a {} from {} who works as a {}. {}, is a {} from {} and works as a {}."     
     , fe_name, fe_status, fe_hometown, fe_career, m_name, m_status, m_hometown, m_career);
     
     // when testing is finished, remember to rename return as script     
