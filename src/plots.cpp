@@ -22,10 +22,13 @@ string default()
 string default_plot(map <string, string>& char_attributes, bool prof_statuses[]){
 
 // test case 3, determine if pro_statuse are returned.
-    string dplot = format("{} is a {} from {} who works as a {}. {}, is a {} from {} and works as a {}.she is {}, he is {}"     
-    , char_attributes["fe_name"], char_attributes["fe_status"], char_attributes["fe_hometown"], char_attributes["fe_career"],
-    char_attributes["m_name"], char_attributes["m_status"], char_attributes["m_hometown"], char_attributes["m_career"],
-    prof_statuses[0], prof_statuses[1]);
+    string dplot = format(R"(
+    
+   {} is a hard working {} from {}. She is a {} at heart. The Christmas season has started
+    and she is prepared for all the holly jolly merriment of the season!
+    )"    
+    , char_attributes["fe_name"], char_attributes["fe_career"], char_attributes["fe_hometown"], char_attributes["fe_hometown"]
+    );
     
     return dplot;
 }
