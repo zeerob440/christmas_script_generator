@@ -88,7 +88,7 @@ FUNCTIONS AS DESIGNED DATE:
 
 //Start main.cpp
 
-// TODO create plot development in generate_script.cpp using char "attributes", flowchart design.
+// TODO: build out default plot 21 DEC 2026
 
 int main(){
     // main navigation menu

@@ -21,7 +21,7 @@ string default()
 */
 string default_plot(map <string, string>& char_attributes, bool prof_statuses[]){
 
-// test case 3, determine if pro_statuse are returned.
+// TODO: build out default plot 21 DEC 2026
     string dplot = format(R"(
     
    {} is a hard working {} from {}. She is a {} at heart. The Christmas season has started
