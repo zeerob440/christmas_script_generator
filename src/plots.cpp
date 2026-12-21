@@ -1,6 +1,7 @@
 #include <iostream>
 #include <format>
 #include <string>
+#include <map>
 using  namespace std; 
 
 /*
@@ -24,11 +25,11 @@ string char_attributes[8] = {fe_name, m_name, fe_status, m_status, fe_hometown, 
 male attributes are odd indices
 female attributes are even indices
 */
-string default_plot(string char_attributes[]){
+string default_plot(map <string, string>& char_attributes){
 
     string dplot = format("{} is a {} from {} who works as a {}. {}, is a {} from {} and works as a {}."     
-    , char_attributes[0], char_attributes[2], char_attributes[4], char_attributes[6],
-     char_attributes[1], char_attributes[3], char_attributes[5], char_attributes[7]);
+    , char_attributes["fe_name"], char_attributes["fe_status"], char_attributes["fe_hometown"], char_attributes["fe_career"],
+     char_attributes["m_name"], char_attributes["m_status"], char_attributes["m_hometown"], char_attributes["m_career"]);
     
      return dplot;
 }

@@ -1,6 +1,7 @@
 #include <iostream>
 #include <string>
-#include <format> 
+#include <format>
+#include <map> 
 #include "../include/random_gen.hpp"
 #include "../include/plots.hpp"
 using namespace std;
@@ -148,8 +149,15 @@ string gen_script() {
     female attributes are even indicies
     male attributes are odd indicies
     */
-    string char_attributes[8] = {fe_name, m_name, fe_status, m_status, fe_hometown, m_hometown,
-        fe_career, m_career};
+    map <string, string> char_attributes = {
+        {"fe_name", fe_name}, 
+        {"m_name", m_name}, 
+        {"fe_status", fe_status},
+        {"m_status", m_status,}, 
+        {"fe_hometown", fe_hometown}, 
+        {"m_hometown", m_hometown},
+        {"fe_career", fe_career}, 
+        {"m_career",m_career}};
         
     
 

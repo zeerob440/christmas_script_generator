@@ -1,5 +1,6 @@
 #pragma once
 #include <string>
+#include <map>
 using namespace std; 
 
-string default_plot(string char_attributes []);
+string default_plot(map <string, string>& char_attributes);
