@@ -27,7 +27,7 @@ string default_plot(map <string, string>& char_attributes, bool prof_statuses[])
    {} is a hard working {} from {}. She is a {} at heart. The Christmas season has started
     and she is prepared for all the holly jolly merriment of the season!
     )"    
-    , char_attributes["fe_name"], char_attributes["fe_career"], char_attributes["fe_hometown"], char_attributes["fe_hometown"]
+    , char_attributes["fe_name"], char_attributes["fe_career"], char_attributes["fe_status"], char_attributes["fe_hometown"]
     );
     
     return dplot;
