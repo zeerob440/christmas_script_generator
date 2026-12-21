@@ -2,6 +2,7 @@
 #include <format>
 #include <string>
 #include <map>
+#include "../include/script_generator.hpp"
 using  namespace std; 
 
 /*
@@ -15,16 +16,16 @@ string family_crisis(); prof woman city, small town man
 string  alt_life(); 
 
 string default()
-*/
 
-/*
-passed map reference char_attributes as arg for default_plot() to increase readability
+//passed map reference char_attributes as arg for default_plot() to increase readability
 */
-string default_plot(map <string, string>& char_attributes){
+string default_plot(map <string, string>& char_attributes, bool prof_statuses[]){
 
-    string dplot = format("{} is a {} from {} who works as a {}. {}, is a {} from {} and works as a {}."     
+// test case 3, determine if pro_statuse are returned.
+    string dplot = format("{} is a {} from {} who works as a {}. {}, is a {} from {} and works as a {}.she is {}, he is {}"     
     , char_attributes["fe_name"], char_attributes["fe_status"], char_attributes["fe_hometown"], char_attributes["fe_career"],
-     char_attributes["m_name"], char_attributes["m_status"], char_attributes["m_hometown"], char_attributes["m_career"]);
+    char_attributes["m_name"], char_attributes["m_status"], char_attributes["m_hometown"], char_attributes["m_career"],
+    prof_statuses[0], prof_statuses[1]);
     
-     return dplot;
+    return dplot;
 }

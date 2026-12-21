@@ -143,7 +143,7 @@ string gen_script() {
     }
 
      /*
-    char_attributes is map that stroes all the generated char attributes
+    char_attributes is map that stores all the generated char attributes
     this map  is passed to plots.cpp via reference to develop scripts
     */
     map <string, string> char_attributes = {
@@ -155,13 +155,16 @@ string gen_script() {
         {"m_hometown", m_hometown},
         {"fe_career", fe_career}, 
         {"m_career",m_career}};
+
+    // passes professional statuses to plot.cpp
+    bool prof_statuses[2] {f_is_professional, m_is_professional};
         
     
 
 // TODO: add an array here to pass char attributes to plots.cpp
 // TEST: return a default plot using the test return string.
 
-string test_return_de_plots = default_plot(char_attributes);
+string test_return_de_plots = default_plot(char_attributes, prof_statuses);
 return test_return_de_plots;  
 
     // build plot if/else if /else structure
