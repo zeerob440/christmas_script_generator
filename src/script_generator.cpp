@@ -160,12 +160,40 @@ string gen_script() {
     bool prof_statuses[2] {f_is_professional, m_is_professional};
         
     
+// bulid plot if else if else structure to generate plots
 
-// TODO: add an array here to pass char attributes to plots.cpp
-// TEST: return a default plot using the test return string.
+    if (m_career == fe_career){
+        string mixup_script = mixup_plot(char_attributes, prof_statuses);
+        return mixup_script;
+    }
+    else if (m_hometown == fe_hometown){
+        string rivals_script = rivals_plot(char_attributes, prof_statuses);
+        return rivals_script;
+    }
+    else if (f_is_professional == true && fe_status == "big city woman" && m_is_professional == false
+        && m_status == "small town guy"){
+           string f_over_worked_script = f_overworked_plot(char_attributes, prof_statuses);
+           return f_over_worked_script; 
+        }
+    else if (m_is_professional == true && f_is_professional == false && fe_hometown == m_hometown){
+        string m_boss_script = m_boss_plot(char_attributes, prof_statuses);
+        return m_boss_script;
+    }
+    else if (m_status == "big city guy" && fe_status == "small town girl"){
+        string otga_script = one_that_got_away_plot(char_attributes, prof_statuses);
+        return otga_script;
+    }
+    else if (m_status == "small town guy" && fe_status == "big city woman"){
+        string family_values_script = fam_crisis_plot(char_attributes, prof_statuses);
+        return family_values_script;
+    }
+    else {
+        string random_default_script = default_plot(char_attributes, prof_statuses);
+        return random_default_script;  
+    }
 
-string test_return_de_plots = default_plot(char_attributes, prof_statuses);
-return test_return_de_plots;  
+
+
 
     // build plot if/else if /else structure
 

@@ -7,13 +7,12 @@ using  namespace std;
 
 /*
 potential plots
-string rivals(); // if professional == true same job, same city or town
-string setback(); // big city woman and professional && small_town man
-string mixup(); // same job different city or town
+string rivals(); // if professional == true same job, same city or town (conflict)
+string setback(); // big city woman and professional && small_town man (conflict)
+string mixup(); // same job different city or town                     (conflict/ meet cute)
 string take_over(); big city man prof man small town woman // more conditions as well
-string boss(); // prof man, entry woman same city or town
+string boss(); // prof man, entry woman same city or town (conflict)
 string family_crisis(); prof woman city, small town man
-string  alt_life(); 
 
 string default()
 
@@ -21,7 +20,7 @@ string default()
 */
 string default_plot(map <string, string>& char_attributes, bool prof_statuses[]){
 
-// TODO: build out default plot 21 DEC 2026
+
     string dplot = format(R"(
     
     {} is a hard working {} from {}. She is a {} at heart. The Christmas season has started
@@ -47,4 +46,29 @@ string default_plot(map <string, string>& char_attributes, bool prof_statuses[])
     );
     
     return dplot;
+}
+
+string mixup_plot(map <string, string>& char_attributes, bool prof_statuses[]){
+    string mixup = "Mixup mixup goes here";
+    return mixup;
+}
+string rivals_plot(map <string, string>& char_attributes, bool prof_statuses[]){
+    string rivals = "Rivals script goes here";
+    return rivals;
+}
+string f_overworked_plot(map <string, string>& char_attributes, bool prof_statuses[]){
+    string f_overworked = "F_overworked script goes here.";
+    return f_overworked;
+}
+string m_boss_plot(map <string, string>& char_attributes, bool prof_statuses[]){
+    string m_boss = "male boss script goes here.";
+    return m_boss;
+}
+string one_that_got_away_plot(map <string, string>& char_attributes, bool prof_statuses[]){
+    string otga = "otga script goes here";
+    return otga;
+}
+string fam_crisis_plot(map <string, string>& char_attributes, bool prof_statuses[]){
+    string fam_values = "fam values script goes here";
+    return fam_values;
 }
