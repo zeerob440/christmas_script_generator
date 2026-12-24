@@ -160,7 +160,7 @@ string gen_script() {
     bool prof_statuses[2] {f_is_professional, m_is_professional};
         
     
-// bulid plot if else if else structure to generate plots
+// TODO write plots on CRAY-XMP, better keyboard than MU-TH-ER
 
     if (m_career == fe_career){
         string mixup_script = mixup_plot(char_attributes, prof_statuses);
@@ -191,13 +191,6 @@ string gen_script() {
         string random_default_script = default_plot(char_attributes, prof_statuses);
         return random_default_script;  
     }
-
-
-
-
-    // build plot if/else if /else structure
-
-    // TODO create plot development in generate_script.cpp using char "attributes", flowchart design.
 
     // test 01
     /*string test_return = format("{} is a {} from {} who works as a {}. {}, is a {} from {} and works as a {}."     
